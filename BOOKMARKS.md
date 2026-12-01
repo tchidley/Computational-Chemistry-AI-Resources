@@ -1,91 +1,122 @@
 
 # Computational Chemistry & AI Resources
 
-A curated directory of software, Python libraries, scientific databases, computational tools, and educational resources exploring the intersection of chemistry, programming, and artificial intelligence.
+A curated directory of Python libraries, scientific software, computational tools, chemical databases, and educational resources exploring the intersection of chemistry, programming, and artificial intelligence.
 
 This collection is intended for students, researchers, developers, and anyone interested in computational chemistry and scientific computing.
 
 ---
 
-## 1. Python for Chemistry
+## Table of Contents
 
-Python libraries and tools for scientific programming, chemical data processing, numerical calculations, and cheminformatics.
+1. [Python Libraries](#1-python-libraries)
+2. [Computational Chemistry Tools](#2-computational-chemistry-tools)
+3. [Artificial Intelligence & Machine Learning Tools](#3-artificial-intelligence--machine-learning-tools)
+4. [Chemical Databases](#4-chemical-databases)
+5. [Molecular Visualization Tools](#5-molecular-visualization-tools)
+6. [Spectroscopy & NMR Resources](#6-spectroscopy--nmr-resources)
+7. [Tutorials, Courses & Certifications](#7-tutorials-courses--certifications)
+8. [GitHub Chemistry Projects](#8-github-chemistry-projects)
+
+---
+
+## 1. Python Libraries
+
+Python packages and libraries for scientific programming, numerical computing, cheminformatics, molecular modelling, and chemical data analysis.
 
 ### NumPy
-Fundamental Python library for numerical computing, multidimensional arrays, and mathematical operations.
 
-- Website: https://numpy.org/
-- GitHub: https://github.com/numpy/numpy
+- **Type:** Python library – numerical computing
+- **Purpose:** Provides multidimensional arrays, mathematical operations, and numerical computing functionality.
+- **Website:** https://numpy.org/
+- **GitHub:** https://github.com/numpy/numpy
 
 ### SciPy
-Scientific computing library providing optimization, integration, statistics, signal processing, and numerical algorithms.
 
-- Website: https://scipy.org/
-- GitHub: https://github.com/scipy/scipy
+- **Type:** Python library – scientific computing
+- **Purpose:** Provides tools for optimization, integration, statistics, signal processing, and numerical algorithms.
+- **Website:** https://scipy.org/
+- **GitHub:** https://github.com/scipy/scipy
 
 ### RDKit
-Open-source cheminformatics toolkit for molecular structures, chemical fingerprints, molecular descriptors, and substructure searching.
 
-- Website: https://www.rdkit.org/
-- GitHub: https://github.com/rdkit/rdkit
+- **Type:** Python library/cheminformatics toolkit
+- **Purpose:** Works with molecular structures, chemical fingerprints, molecular descriptors, and substructure searching. Generates RDKit Canonical SMILES for molecules of interest.
+- **Website:** https://www.rdkit.org/
+- **GitHub:** https://github.com/rdkit/rdkit
 
 ### Atomic Simulation Environment (ASE)
-Python tools for setting up, manipulating, visualizing, and running atomistic simulations.
 
-- Website: https://ase-lib.org/
-- GitHub: https://gitlab.com/ase/ase
+- **Type:** Python library
+- **Purpose:** Provides tools for setting up, manipulating, visualizing, and running atomistic simulations.
+- **Website:** https://ase-lib.org/
+- **GitHub:** https://gitlab.com/ase/ase
+
+### nmrglue
+
+- **Type:** Python library
+- **Purpose:** Reads, processes, and analyzes NMR data using Python.
+- **Documentation:** https://nmrglue.readthedocs.io/
+- **GitHub:** https://github.com/jjhelmus/nmrglue
 
 ---
 
-## 2. Computational Chemistry
+## 2. Computational Chemistry Tools
 
-Software for quantum chemistry, molecular simulations, electronic structure calculations, and computational modelling.
+Scientific software for quantum chemistry, electronic structure calculations, molecular simulations, and computational modelling.
 
 ### Psi4
-Open-source quantum chemistry software for electronic structure calculations and molecular properties.
 
-- Website: https://psicode.org/
-- GitHub: https://github.com/psi4/psi4
+- **Type:** Computational chemistry software
+- **Purpose:** Performs quantum chemistry calculations, electronic structure analysis, and molecular property predictions.
+- **Website:** https://psicode.org/
+- **GitHub:** https://github.com/psi4/psi4
 
 ### ORCA
-Quantum chemistry software supporting electronic structure calculations, spectroscopy, and molecular modelling.
 
-- Website: https://www.faccts.de/orca/
+- **Type:** Computational chemistry software
+- **Purpose:** Performs electronic structure calculations, spectroscopy simulations, and molecular modelling.
+- **Website:** https://www.faccts.de/orca/
 
 ### CP2K
-Open-source software for atomistic simulations, electronic structure calculations, and molecular dynamics.
 
-- Website: https://www.cp2k.org/
-- GitHub: https://github.com/cp2k/cp2k
+- **Type:** Computational chemistry and molecular simulation software
+- **Purpose:** Performs atomistic simulations, electronic structure calculations, and molecular dynamics.
+- **Website:** https://www.cp2k.org/
+- **GitHub:** https://github.com/cp2k/cp2k
 
 ### Quantum ESPRESSO
-Open-source suite for electronic structure calculations and materials modelling using density functional theory.
 
-- Website: https://www.quantum-espresso.org/
-- GitHub: https://github.com/QEF/espresso
+- **Type:** Computational chemistry and materials modelling software
+- **Purpose:** Performs electronic structure calculations and materials modelling using density functional theory.
+- **Website:** https://www.quantum-espresso.org/
+- **GitHub:** https://github.com/QEF/espresso
 
 ---
 
-## 3. Artificial Intelligence & Machine Learning
+## 3. Artificial Intelligence & Machine Learning Tools
 
-Machine learning frameworks and AI tools for molecular property prediction, chemical discovery, and scientific research.
+AI frameworks and machine learning software for molecular property prediction, chemical discovery, and scientific research.
 
 ### DeepChem
-Open-source machine learning tools for chemistry, biology, materials science, and drug discovery.
 
-- Website: https://deepchem.io/
-- GitHub: https://github.com/deepchem/deepchem
+- **Type:** Python library/machine learning framework
+- **Purpose:** Provides machine learning tools for chemistry, biology, materials science, and drug discovery.
+- **Website:** https://deepchem.io/
+- **GitHub:** https://github.com/deepchem/deepchem
 
 ### Chemprop
-Message-passing neural networks for molecular property prediction and cheminformatics applications.
 
-- GitHub: https://github.com/chemprop/chemprop
+- **Type:** Python package/machine learning software
+- **Purpose:** Uses message-passing neural networks for molecular property prediction and cheminformatics applications.
+- **GitHub:** https://github.com/chemprop/chemprop
 
 ### PyTorch
-Machine learning framework for developing and training neural networks and scientific AI models.
 
-- Website: https://pytorch.org/
-- GitHub: https://github.com/pytorch/pytorch
+- **Type:** Python machine learning library/framework
+- **Purpose:** Provides tools for developing and training neural networks and scientific AI models.
+- **Website:** https://pytorch.org/
+- **GitHub:** https://github.com/pytorch/pytorch
 
 ---
 
@@ -94,63 +125,72 @@ Machine learning framework for developing and training neural networks and scien
 Scientific databases providing chemical structures, molecular properties, biological activity, and research data.
 
 ### PubChem
-Chemical information database maintained by the National Center for Biotechnology Information (NCBI).
 
-- Website: https://pubchem.ncbi.nlm.nih.gov/
+- **Type:** Chemical database
+- **Purpose:** Provides chemical structures, molecular properties, identifiers, and compound information.
+- **Website:** https://pubchem.ncbi.nlm.nih.gov/
 
 ### ChemSpider
-Chemical structure database providing access to chemical information and related data.
 
-- Website: https://www.chemspider.com/
+- **Type:** Chemical database
+- **Purpose:** Provides access to chemical structures, properties, and related chemical information.
+- **Website:** https://www.chemspider.com/
 
 ### ChEMBL
-Open database of bioactive molecules with drug-like properties and associated biological activity data.
 
-- Website: https://www.ebi.ac.uk/chembl/
+- **Type:** Bioactivity database
+- **Purpose:** Provides information about bioactive molecules, drug-like compounds, and associated biological activity.
+- **Website:** https://www.ebi.ac.uk/chembl/
 
 ### Protein Data Bank (PDB)
-International resource for three-dimensional structural data of proteins, nucleic acids, and other biological macromolecules.
 
-- Website: https://www.rcsb.org/
+- **Type:** Biological structure database
+- **Purpose:** Provides three-dimensional structural data for proteins, nucleic acids, and other biological macromolecules.
+- **Website:** https://www.rcsb.org/
 
 ---
 
-## 5. Molecular Visualization & Modeling
+## 5. Molecular Visualization Tools
 
 Software for molecular structure visualization, 3D modelling, molecular graphics, and scientific rendering.
 
 ### Avogadro
-Molecular editor and visualization application for building and examining chemical structures.
 
-- Website: https://avogadro.cc/
-- GitHub: https://github.com/OpenChemistry/avogadrolibs
+- **Type:** Molecular editor / visualization software
+- **Purpose:** Builds, edits, and visualizes chemical structures in three dimensions.
+- **Website:** https://avogadro.cc/
+- **GitHub:** https://github.com/OpenChemistry/avogadrolibs
 
 ### PyMOL
-Molecular visualization system for displaying and analyzing biological macromolecules and chemical structures.
 
-- Website: https://pymol.org/
+- **Type:** Molecular visualization software
+- **Purpose:** Displays and analyzes molecular structures, proteins, and other biological macromolecules.
+- **Website:** https://pymol.org/
 
-### VMD
-Visual Molecular Dynamics software for molecular visualization and analysis of biological systems.
+### VMD (Visual Molecular Dynamics)
 
-- Website: https://www.ks.uiuc.edu/Research/vmd/
+- **Type:** Molecular visualization and analysis software
+- **Purpose:** Visualizes and analyzes molecular systems and molecular dynamics simulations.
+- **Website:** https://www.ks.uiuc.edu/Research/vmd/
 
 ---
 
-## 6. Spectroscopy & NMR
+## 6. Spectroscopy & NMR Resources
 
 Software and resources for nuclear magnetic resonance, spectral processing, and analytical chemistry.
 
-### nmrglue
-Python package for reading, processing, and analyzing NMR data.
-
-- GitHub: https://github.com/jjhelmus/nmrglue
-- Documentation: https://nmrglue.readthedocs.io/
-
 ### MestReNova (Mnova)
-Commercial software for processing and analyzing NMR, MS, and other analytical chemistry data.
 
-- Website: https://mestrelab.com/
+- **Type:** Commercial spectroscopy software
+- **Purpose:** Processes and analyzes NMR, mass spectrometry, and other analytical chemistry data.
+- **Website:** https://mestrelab.com/
+
+### nmrglue
+
+- **Type:** Python library
+- **Purpose:** Provides Python-based tools for reading, processing, and analyzing NMR data.
+- **Documentation:** https://nmrglue.readthedocs.io/
+- **GitHub:** https://github.com/jjhelmus/nmrglue
 
 ---
 
@@ -159,24 +199,28 @@ Commercial software for processing and analyzing NMR, MS, and other analytical c
 Educational resources for learning Python, scientific programming, computational chemistry, and artificial intelligence.
 
 ### Python Documentation
-Official Python documentation, tutorials, and language reference.
 
-- Website: https://docs.python.org/3/
+- **Type:** Official programming language documentation
+- **Purpose:** Provides Python tutorials, language references, and programming documentation.
+- **Website:** https://docs.python.org/3/
 
 ### RDKit Documentation
-Guides, examples, and technical documentation for cheminformatics programming.
 
-- Website: https://www.rdkit.org/docs/
+- **Type:** Software documentation and tutorials
+- **Purpose:** Provides guides, examples, and technical documentation for cheminformatics programming.
+- **Website:** https://www.rdkit.org/docs/
 
 ### SciPy Lecture Notes
-Educational material covering scientific computing with Python.
 
-- Website: https://scipy-lectures.org/
+- **Type:** Scientific computing tutorials
+- **Purpose:** Educational material covering scientific computing with Python.
+- **Website:** https://scipy-lectures.org/
 
 ### Microsoft Learn
-Free technical learning paths and credentials covering programming, AI, cloud computing, and developer tools.
 
-- Website: https://learn.microsoft.com/training/
+- **Type:** Online learning and certification platform
+- **Purpose:** Provides learning paths and credentials covering programming, AI, cloud computing, and developer tools.
+- **Website:** https://learn.microsoft.com/training/
 
 ---
 
@@ -185,20 +229,23 @@ Free technical learning paths and credentials covering programming, AI, cloud co
 Open-source repositories, community collections, and collaborative chemistry software projects.
 
 ### Awesome Python Chemistry
-A curated collection of Python packages, libraries, software, and resources related to chemistry.
 
-- Original author: lmmentel
-- GitHub: https://github.com/lmmentel/awesome-python-chemistry
+- **Type:** Curated GitHub resource collection
+- **Author:** lmmentel
+- **Purpose:** Collects Python packages, libraries, software, and resources related to chemistry.
+- **GitHub:** https://github.com/lmmentel/awesome-python-chemistry
 
 ### RDKit
-Open-source cheminformatics toolkit and Python integration.
 
-- GitHub: https://github.com/rdkit/rdkit
+- **Type:** Open-source Python library / cheminformatics toolkit
+- **Purpose:** Provides tools for chemical structure processing, molecular descriptors, and cheminformatics.
+- **GitHub:** https://github.com/rdkit/rdkit
 
 ### DeepChem
-Open-source machine learning framework for scientific applications.
 
-- GitHub: https://github.com/deepchem/deepchem
+- **Type:** Open-source Python library/machine learning framework
+- **Purpose:** Provides machine learning functionality for chemistry and scientific applications.
+- **GitHub:** https://github.com/deepchem/deepchem
 
 ---
 
