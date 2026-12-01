@@ -11,7 +11,8 @@ Exploring the intersection of **Chemistry | Python | Computational Science | Art
 
 Browse the organized resource collection:
 
-### [📚 Chemistry Resources & References](BOOKMARKS.md)
+
+### 📚 <a href="BOOKMARKS.md">Chemistry Resources & References</a>
 
 Explore eight categories of scientific resources:
 
