@@ -1,27 +1,34 @@
+
 # Computational Chemistry & AI Resources
 
-Welcome! This repository is a growing collection of resources exploring the intersection of chemistry, computational science, Python programming, and artificial intelligence.
+A curated collection of Python libraries, computational chemistry software, artificial intelligence frameworks, chemical databases, and scientific learning resources.
+
+Exploring the intersection of **Chemistry | Python | Computational Science | Artificial Intelligence**.
+
+---
+
+## Explore the Directory
+
+Browse the organized resource collection:
+
+### [📚 Chemistry Resources & References](BOOKMARKS.md)
+
+Explore eight categories of scientific resources:
+
+1. [Python Libraries](BOOKMARKS.md#1-python-libraries)
+2. [Computational Chemistry Tools](BOOKMARKS.md#2-computational-chemistry-tools)
+3. [Artificial Intelligence & Machine Learning Tools](BOOKMARKS.md#3-artificial-intelligence--machine-learning-tools)
+4. [Chemical Databases](BOOKMARKS.md#4-chemical-databases)
+5. [Molecular Visualization Tools](BOOKMARKS.md#5-molecular-visualization-tools)
+6. [Spectroscopy & NMR Resources](BOOKMARKS.md#6-spectroscopy--nmr-resources)
+7. [Tutorials, Courses & Certifications](BOOKMARKS.md#7-tutorials-courses--certifications)
+8. [GitHub Chemistry Projects](BOOKMARKS.md#8-github-chemistry-projects)
+
+---
 
 ## About This Repository
 
-The goal of this project is to collect, organize, and share useful tools, software, libraries, databases, tutorials, and educational resources related to modern chemistry and scientific computing.
-
-## Topics
-
-- **Python for Chemistry** – Python libraries and scientific programming.
-- **Computational Chemistry** – Computational methods and chemical simulations.
-- **Molecular Modeling** – Molecular structures and visualization.
-- **Artificial Intelligence in Chemistry** – Machine learning and AI applications.
-- **Chemical Databases** – Chemical information and molecular databases.
-- **Spectroscopy & NMR** – Spectroscopic analysis and related tools.
-- **Molecular Visualization** – Software for displaying chemical structures.
-- **Learning Resources** – Tutorials, courses, and certifications.
-
-## Repository Contents
-
-| File | Description |
-|---|---|
-| [BOOKMARKS.md](BOOKMARKS.md) | Curated chemistry resources and useful links |
+The goal of this project is to collect, organize, and share useful scientific tools, software, libraries, databases, tutorials, and educational resources related to modern chemistry and scientific computing.
 
 ## Project Goals
 
@@ -29,12 +36,24 @@ The goal of this project is to collect, organize, and share useful tools, softwa
 - Explore Python applications in chemistry.
 - Investigate the growing role of AI in scientific research.
 - Build an organized collection of learning and research resources.
-- Continuously expand and improve this repository.
+- Encourage exploration of open-source scientific software.
 
-## Contributions
+## Resource Classifications
 
-This is a personal learning and resource collection. Suggestions, improvements, and additional resources are welcome.
+Resources are identified by their primary type to help distinguish between:
+
+- **Python Libraries** – Packages and modules used directly in Python.
+- **Scientific Software** – Standalone applications and computational tools.
+- **AI & Machine Learning Frameworks** – Tools for developing and applying machine learning models.
+- **Chemical Databases** – Collections of chemical and molecular information.
+- **Educational Resources** – Tutorials, documentation, courses, and certifications.
+
+## Contributions & Suggestions
+
+This is a growing personal collection. Suggestions for additional libraries, tools, databases, and educational resources are welcome.
 
 ---
 
 **Maintained by:** Tristan Chidley
+
+**Interests:** Chemistry | Materials Science | Python | Artificial Intelligence
