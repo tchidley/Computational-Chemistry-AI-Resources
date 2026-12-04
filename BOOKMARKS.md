@@ -98,6 +98,12 @@ Scientific software for quantum chemistry, electronic structure calculations, mo
 
 AI frameworks and machine learning software for molecular property prediction, chemical discovery, and scientific research.
 
+### MatterSeek
+
+- **Type:** AI materials design platform
+- **Purpose:** It supports both the forward and the inverse design workflow.
+- **Website:** https://www.yuyaomatterseek.net/
+
 ### DeepChem
 
 - **Type:** Python library/machine learning framework
