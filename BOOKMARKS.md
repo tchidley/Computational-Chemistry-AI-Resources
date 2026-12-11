@@ -148,6 +148,25 @@ Scientific databases providing chemical structures, molecular properties, biolog
 - **Purpose:** Provides three-dimensional structural data for proteins, nucleic acids, and other biological macromolecules.
 - **Website:** https://www.rcsb.org/
 
+
+
+
+
+### Open Reaction Database (ORD)
+- **Type:** Chemical Reaction Database / Research Dataset
+- **Focus:** Organic chemistry, reaction informatics, machine learning and reaction prediction.
+- **Description:** An open-access database and standardized infrastructure for collecting, sharing and analyzing organic chemical reaction data. Supports computational chemistry, machine learning, reaction prediction and synthesis planning.
+- **Website:** https://open-reaction-database.org/
+- **Documentation:** https://docs.open-reaction-database.org/en/latest/
+- **GitHub:** https://github.com/open-reaction-database
+- **Python:** `ord-schema`
+
+
+
+
+
+
+
 ---
 
 ## 5. Molecular Visualization Tools
