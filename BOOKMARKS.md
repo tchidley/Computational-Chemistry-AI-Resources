@@ -59,6 +59,17 @@ Python packages and libraries for scientific programming, numerical computing, c
 - **Documentation:** https://nmrglue.readthedocs.io/
 - **GitHub:** https://github.com/jjhelmus/nmrglue
 
+### MoleculeKit
+
+- **Type:** Python library
+- **Purpose:** Manipulates, analyzes, and visualizes molecular structures for computational chemistry and molecular modelling.
+- **Documentation:** [https://software.acellera.com/moleculekit/](https://software.acellera.com/moleculekit/)
+- **GitHub:** [https://github.com/Acellera/moleculekit](https://github.com/Acellera/moleculekit)
+
+
+
+
+
 ---
 
 ## 2. Computational Chemistry Tools
