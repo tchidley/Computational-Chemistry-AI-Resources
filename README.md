@@ -48,6 +48,8 @@ Resources are identified by their primary type to help distinguish between:
 - **AI & Machine Learning Frameworks** – Tools for developing and applying machine learning models.
 - **Chemical Databases** – Collections of chemical and molecular information.
 - **Educational Resources** – Tutorials, documentation, courses, and certifications.
+- - [MoleculeKit](https://github.com/Acellera/moleculekit) – A Python library for reading, writing, manipulating, analysing, and visualizing molecular structures. Supports molecular structure processing, atom and bond manipulation, molecular alignment, and integration with computational molecular modelling workflows. ([Documentation](https://software.acellera.com/moleculekit/index.html))
+    
 
 ## Contributions & Suggestions
 
