@@ -1,4 +1,5 @@
 
+
 # Computational Chemistry & AI Resources
 
 A curated directory of Python libraries, scientific software, computational tools, chemical databases, and educational resources exploring the intersection of chemistry, programming, and artificial intelligence.
@@ -11,6 +12,7 @@ This collection is intended for students, researchers, developers, and anyone in
 
 1. [Python Libraries](#1-python-libraries)
 2. [Computational Chemistry Tools](#2-computational-chemistry-tools)
+   - [Chemical Structure & Nomenclature Tools](#chemical-structure--nomenclature-tools)
 3. [Artificial Intelligence & Machine Learning Tools](#3-artificial-intelligence--machine-learning-tools)
 4. [Chemical Databases](#4-chemical-databases)
 5. [Molecular Visualization Tools](#5-molecular-visualization-tools)
@@ -63,12 +65,8 @@ Python packages and libraries for scientific programming, numerical computing, c
 
 - **Type:** Python library
 - **Purpose:** Manipulates, analyzes, and visualizes molecular structures for computational chemistry and molecular modelling.
-- **Documentation:** [https://software.acellera.com/moleculekit/](https://software.acellera.com/moleculekit/)
-- **GitHub:** [https://github.com/Acellera/moleculekit](https://github.com/Acellera/moleculekit)
-
-
-
-
+- **Documentation:** https://software.acellera.com/moleculekit/
+- **GitHub:** https://github.com/Acellera/moleculekit
 
 ---
 
@@ -102,6 +100,21 @@ Scientific software for quantum chemistry, electronic structure calculations, mo
 - **Purpose:** Performs electronic structure calculations and materials modelling using density functional theory.
 - **Website:** https://www.quantum-espresso.org/
 - **GitHub:** https://github.com/QEF/espresso
+
+### Chemical Structure & Nomenclature Tools
+
+Online tools for converting between systematic chemical names, molecular structures, and SMILES representations.
+
+#### TomLeff Informatics
+
+- **Type:** Online cheminformatics tools
+- **Purpose:** Provides tools for converting between IUPAC chemical names, molecular structures, and SMILES representations.
+- **Available Tools:**
+  - IUPAC to Structure
+  - IUPAC to SMILES
+  - SMILES to Structure
+  - SMILES to IUPAC
+- **Website:** https://www.tomleff.com/
 
 ---
 
@@ -159,11 +172,8 @@ Scientific databases providing chemical structures, molecular properties, biolog
 - **Purpose:** Provides three-dimensional structural data for proteins, nucleic acids, and other biological macromolecules.
 - **Website:** https://www.rcsb.org/
 
-
-
-
-
 ### Open Reaction Database (ORD)
+
 - **Type:** Chemical Reaction Database / Research Dataset
 - **Focus:** Organic chemistry, reaction informatics, machine learning and reaction prediction.
 - **Description:** An open-access database and standardized infrastructure for collecting, sharing and analyzing organic chemical reaction data. Supports computational chemistry, machine learning, reaction prediction and synthesis planning.
@@ -171,12 +181,6 @@ Scientific databases providing chemical structures, molecular properties, biolog
 - **Documentation:** https://docs.open-reaction-database.org/en/latest/
 - **GitHub:** https://github.com/open-reaction-database
 - **Python:** `ord-schema`
-
-
-
-
-
-
 
 ---
 
