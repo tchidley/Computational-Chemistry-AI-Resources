@@ -13,6 +13,7 @@ This collection is intended for students, researchers, developers, and anyone in
 1. [Python Libraries](#1-python-libraries)
 2. [Computational Chemistry Tools](#2-computational-chemistry-tools)
    - [Chemical Structure & Nomenclature Tools](#chemical-structure--nomenclature-tools)
+   - [Scientific Data Analysis & Statistics Tools](#scientific-data-analysis--statistics-tools)
 3. [Artificial Intelligence & Machine Learning Tools](#3-artificial-intelligence--machine-learning-tools)
 4. [Chemical Databases](#4-chemical-databases)
 5. [Molecular Visualization Tools](#5-molecular-visualization-tools)
@@ -115,6 +116,16 @@ Online tools for converting between systematic chemical names, molecular structu
   - SMILES to Structure
   - SMILES to IUPAC
 - **Website:** https://www.tomleff.com/
+
+### Scientific Data Analysis & Statistics Tools
+
+#### GraphPad Prism
+
+- **Type:** Commercial scientific graphing and statistical analysis software
+- **Purpose:** Analyzes experimental data and creates publication-quality scientific graphs. Supports statistical tests, ANOVA, linear and nonlinear regression, dose-response analysis, enzyme kinetics, survival analysis, and curve fitting.
+- **Website:** https://www.graphpad.com/
+- **Features:** https://www.graphpad.com/features
+- **Documentation:** https://www.graphpad.com/guides/prism/latest/user-guide/
 
 ---
 
