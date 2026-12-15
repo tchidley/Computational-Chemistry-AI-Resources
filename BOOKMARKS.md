@@ -191,7 +191,8 @@ Scientific databases providing chemical structures, molecular properties, biolog
 - **Website:** https://open-reaction-database.org/
 - **Documentation:** https://docs.open-reaction-database.org/en/latest/
 - **GitHub:** https://github.com/open-reaction-database
-- **Python:** `ord-schema`
+- **Python Package:** [ord-schema](https://github.com/open-reaction-database/ord-schema)
+- **Installation:** `pip install ord-schema`
 
 ---
 
