@@ -1,6 +1,5 @@
 
 
-
 # Computational Chemistry & AI Resources
 
 A curated collection of Python libraries, computational chemistry software, artificial intelligence frameworks, chemical databases, and scientific learning resources.
@@ -24,6 +23,7 @@ Explore eight categories of scientific resources:
 3. [Artificial Intelligence & Machine Learning Tools](BOOKMARKS.md#3-artificial-intelligence--machine-learning-tools)
 4. [Chemical Databases](BOOKMARKS.md#4-chemical-databases)
 5. [Molecular Visualization Tools](BOOKMARKS.md#5-molecular-visualization-tools)
+   - [Scientific Illustration Resources](BOOKMARKS.md#scientific-illustration-resources)
 6. [Spectroscopy & NMR Resources](BOOKMARKS.md#6-spectroscopy--nmr-resources)
 7. [Tutorials, Courses & Certifications](BOOKMARKS.md#7-tutorials-courses--certifications)
 8. [GitHub Chemistry Projects](BOOKMARKS.md#8-github-chemistry-projects)
@@ -50,6 +50,7 @@ Resources are identified by their primary type to help distinguish between:
 - **Scientific Software** – Standalone applications and computational tools.
 - **AI & Machine Learning Frameworks** – Tools for developing and applying machine learning models.
 - **Chemical Databases** – Collections of chemical and molecular information.
+- **Scientific Illustration Resources** – Open-source icons, diagrams, and vector graphics for scientific figures, presentations, and educational material.
 - **Educational Resources** – Tutorials, documentation, courses, and certifications.
 
 ## Contributions & Suggestions
