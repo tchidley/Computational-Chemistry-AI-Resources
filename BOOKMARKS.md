@@ -12,14 +12,15 @@ This collection is intended for students, researchers, developers, and anyone in
 
 1. [Python Libraries](#1-python-libraries)
 2. [Computational Chemistry Tools](#2-computational-chemistry-tools)
-   - [Chemical Structure & Nomenclature Tools](#chemical-structure--nomenclature-tools)
-   - [Scientific Data Analysis & Statistics Tools](#scientific-data-analysis--statistics-tools)
+      - [Chemical Structure & Nomenclature Tools](#chemical-structure--nomenclature-tools)
+      - [Scientific Data Analysis & Statistics Tools](#scientific-data-analysis--statistics-tools)
 3. [Artificial Intelligence & Machine Learning Tools](#3-artificial-intelligence--machine-learning-tools)
 4. [Chemical Databases](#4-chemical-databases)
 5. [Molecular Visualization Tools](#5-molecular-visualization-tools)
+      - [Scientific Illustration Resources](#scientific-illustration-resources)
 6. [Spectroscopy & NMR Resources](#6-spectroscopy--nmr-resources)
 7. [Tutorials, Courses & Certifications](#7-tutorials-courses--certifications)
-8. [GitHub Chemistry Projects](#8-github-chemistry-projects)
+8. [【entity-GitHub¦canonical_name=GitHub】 Chemistry Projects](#8-github-chemistry-projects)
 
 ---
 
@@ -32,35 +33,35 @@ Python packages and libraries for scientific programming, numerical computing, c
 - **Type:** Python library – numerical computing
 - **Purpose:** Provides multidimensional arrays, mathematical operations, and numerical computing functionality.
 - **Website:** https://numpy.org/
-- **GitHub:** https://github.com/numpy/numpy
+- **【entity-GitHub¦canonical_name=GitHub】:** https://github.com/numpy/numpy
 
 ### SciPy
 
 - **Type:** Python library – scientific computing
 - **Purpose:** Provides tools for optimization, integration, statistics, signal processing, and numerical algorithms.
 - **Website:** https://scipy.org/
-- **GitHub:** https://github.com/scipy/scipy
+- **【entity-GitHub¦canonical_name=GitHub】:** https://github.com/scipy/scipy
 
 ### RDKit
 
 - **Type:** Python library/cheminformatics toolkit
 - **Purpose:** Works with molecular structures, chemical fingerprints, molecular descriptors, and substructure searching. Generates RDKit Canonical SMILES for molecules of interest.
 - **Website:** https://www.rdkit.org/
-- **GitHub:** https://github.com/rdkit/rdkit
+- **【entity-GitHub¦canonical_name=GitHub】:** https://github.com/rdkit/rdkit
 
 ### Atomic Simulation Environment (ASE)
 
 - **Type:** Python library
 - **Purpose:** Provides tools for setting up, manipulating, visualizing, and running atomistic simulations.
 - **Website:** https://ase-lib.org/
-- **GitHub:** https://gitlab.com/ase/ase
+- **【entity-GitHub¦canonical_name=GitHub】:** https://gitlab.com/ase/ase
 
 ### nmrglue
 
 - **Type:** Python library
 - **Purpose:** Reads, processes, and analyzes NMR data using Python.
 - **Documentation:** https://nmrglue.readthedocs.io/
-- **GitHub:** https://github.com/jjhelmus/nmrglue
+- **【entity-GitHub¦canonical_name=GitHub】:** https://github.com/jjhelmus/nmrglue
 
 ### MoleculeKit
 
@@ -80,9 +81,9 @@ Scientific software for quantum chemistry, electronic structure calculations, mo
 - **Type:** Computational chemistry software
 - **Purpose:** Performs quantum chemistry calculations, electronic structure analysis, and molecular property predictions.
 - **Website:** https://psicode.org/
-- **GitHub:** https://github.com/psi4/psi4
+- **【entity-GitHub¦canonical_name=GitHub】:** https://github.com/psi4/psi4
 
-### ORCA
+### 【entity-ORCA¦canonical_name=ORCA】
 
 - **Type:** Computational chemistry software
 - **Purpose:** Performs electronic structure calculations, spectroscopy simulations, and molecular modelling.
@@ -111,10 +112,10 @@ Online tools for converting between systematic chemical names, molecular structu
 - **Type:** Online cheminformatics tools
 - **Purpose:** Provides tools for converting between IUPAC chemical names, molecular structures, and SMILES representations.
 - **Available Tools:**
-  - IUPAC to Structure
-  - IUPAC to SMILES
-  - SMILES to Structure
-  - SMILES to IUPAC
+    - IUPAC to Structure
+    - IUPAC to SMILES
+    - SMILES to Structure
+    - SMILES to IUPAC
 - **Website:** https://www.tomleff.com/
 
 ### Scientific Data Analysis & Statistics Tools
@@ -144,14 +145,14 @@ AI frameworks and machine learning software for molecular property prediction, c
 
 - **Type:** Python package/machine learning software
 - **Purpose:** Uses message-passing neural networks for molecular property prediction and cheminformatics applications.
-- **GitHub:** https://github.com/chemprop/chemprop
+- **【entity-GitHub¦canonical_name=GitHub】:** https://github.com/chemprop/chemprop
 
 ### PyTorch
 
 - **Type:** Python machine learning library/framework
 - **Purpose:** Provides tools for developing and training neural networks and scientific AI models.
 - **Website:** https://pytorch.org/
-- **GitHub:** https://github.com/pytorch/pytorch
+- **【entity-GitHub¦canonical_name=GitHub】:** https://github.com/pytorch/pytorch
 
 ---
 
@@ -190,7 +191,7 @@ Scientific databases providing chemical structures, molecular properties, biolog
 - **Description:** An open-access database and standardized infrastructure for collecting, sharing and analyzing organic chemical reaction data. Supports computational chemistry, machine learning, reaction prediction and synthesis planning.
 - **Website:** https://open-reaction-database.org/
 - **Documentation:** https://docs.open-reaction-database.org/en/latest/
-- **GitHub:** https://github.com/open-reaction-database
+- **【entity-GitHub¦canonical_name=GitHub】:** https://github.com/open-reaction-database
 - **Python Package:** [ord-schema](https://github.com/open-reaction-database/ord-schema)
 - **Installation:** `pip install ord-schema`
 
@@ -219,6 +220,19 @@ Software for molecular structure visualization, 3D modelling, molecular graphics
 - **Purpose:** Visualizes and analyzes molecular systems and molecular dynamics simulations.
 - **Website:** https://www.ks.uiuc.edu/Research/vmd/
 
+### Scientific Illustration Resources
+
+Open-source icons, diagrams, and vector graphics for scientific figures, presentations, and educational material.
+
+#### Bioicons
+
+- **Type:** Open-source scientific illustration library
+- **Purpose:** Provides free SVG icons for scientific illustrations in biology and chemistry. Icons can be downloaded or copied for use and editing in vector software such as Inkscape and Adobe Illustrator. Individual icons may have different licences, so check the licence and attribution requirements for each icon.
+- **Website:** https://bioicons.com/
+- **GitHub:** https://github.com/duerrsimon/bioicons
+- **Example Icon:** [SMILES Code of Molecules](https://openclipart.org/detail/340527/smiles-code-of-molecules) – A CC0 illustration representing molecular SMILES notation, originally available through Bioicons.
+- **Original Bioicons SVG:** https://bioicons.com/icons/cc-0/Molecular_modelling/Simon_D%C3%BCrr/smiles.svg
+
 ---
 
 ## 6. Spectroscopy & NMR Resources
@@ -236,7 +250,7 @@ Software and resources for nuclear magnetic resonance, spectral processing, and 
 - **Type:** Python library
 - **Purpose:** Provides Python-based tools for reading, processing, and analyzing NMR data.
 - **Documentation:** https://nmrglue.readthedocs.io/
-- **GitHub:** https://github.com/jjhelmus/nmrglue
+- **【entity-GitHub¦canonical_name=GitHub】:** https://github.com/jjhelmus/nmrglue
 
 ---
 
@@ -262,7 +276,7 @@ Educational resources for learning Python, scientific programming, computational
 - **Purpose:** Educational material covering scientific computing with Python.
 - **Website:** https://scipy-lectures.org/
 
-### Microsoft Learn
+### 【entity-Microsoft Learn¦canonical_name=Microsoft Learn】
 
 - **Type:** Online learning and certification platform
 - **Purpose:** Provides learning paths and credentials covering programming, AI, cloud computing, and developer tools.
@@ -285,13 +299,13 @@ Open-source repositories, community collections, and collaborative chemistry sof
 
 - **Type:** Open-source Python library / cheminformatics toolkit
 - **Purpose:** Provides tools for chemical structure processing, molecular descriptors, and cheminformatics.
-- **GitHub:** https://github.com/rdkit/rdkit
+- **【entity-GitHub¦canonical_name=GitHub】:** https://github.com/rdkit/rdkit
 
 ### DeepChem
 
 - **Type:** Open-source Python library/machine learning framework
 - **Purpose:** Provides machine learning functionality for chemistry and scientific applications.
-- **GitHub:** https://github.com/deepchem/deepchem
+- **【entity-GitHub¦canonical_name=GitHub】:** https://github.com/deepchem/deepchem
 
 ---
 
