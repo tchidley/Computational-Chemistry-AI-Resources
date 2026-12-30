@@ -2,6 +2,12 @@
 
 # Computational Chemistry & AI Resources
 
+
+<p align="center">
+  <img src="social-preview.png" alt="Computational Chemistry & AI Resources" width="100%">
+</p>
+
+
 A curated collection of Python libraries, computational chemistry software, artificial intelligence frameworks, chemical databases, and scientific learning resources.
 
 Exploring the intersection of **Chemistry | Python | Computational Science | Artificial Intelligence**.
